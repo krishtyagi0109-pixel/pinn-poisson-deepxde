@@ -1,0 +1,6 @@
+deepxde>=1.10
+torch>=2.0
+numpy
+matplotlib
+scipy
+scikit-optimize
