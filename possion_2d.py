@@ -39,7 +39,7 @@ data = dde.data.PDE(
 )
 
 
-net  = dde.nn.FNN([2] + [64*4] + [1], "tanh", "Glorot uniform")
+net  = dde.nn.FNN([2] + [64]*4 + [1], "tanh", "Glorot uniform")
 
 model = dde.Model(data,net)
 
