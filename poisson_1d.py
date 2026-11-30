@@ -47,4 +47,9 @@ losshistory, train_state = model.train(iterations = 10000)
 
 model.compile("L-BFGS")
 
+x = geom.uniform_points(1000, boundary=True)
+y_pred = model.predict(x)
+y_true = exact(x)
+print("L2 relative error:", dde.metrics.l2_relative_error(y_true, y_pred))
+
 losshistory,train_state = model.train()
