@@ -9,8 +9,6 @@ import numpy as np
 import os
 os.environ["DDE_BACKEND"] = "pytorch"
 
-def fn(x,y):
-    return np.pi**2*torch.sin(np.pi*x)*torch.sin(np.pi*y)
   
 def pde(x,y):
     du_xx = dde.grad.hessian(y, x, i=0, j=0)
